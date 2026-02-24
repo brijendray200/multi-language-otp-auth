@@ -1,0 +1,45 @@
+{
+  "name": "multi-language-otp-auth",
+  "version": "1.0.0",
+  "description": "A complete multi-language support system with OTP-based authentication. Supports 6 languages with email verification for French and mobile verification for others.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/multi-language-otp-auth.git"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "build": "tsc",
+    "lint": "eslint src --ext .ts"
+  },
+  "keywords": [
+    "multi-language",
+    "i18n",
+    "internationalization",
+    "otp",
+    "authentication",
+    "email-verification",
+    "sms-verification",
+    "translation",
+    "localization",
+    "typescript",
+    "language-switching"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "fast-check": "^3.15.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {}
+}
